@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TUXMod: чёрно-белая тема лаунчера + чёрно-красное управление -->
+<resources>
+    <!-- Лаунчер: чёрно-белый -->
+    <color name="tux_bg">#000000</color>
+    <color name="tux_surface">#111111</color>
+    <color name="tux_surface_variant">#1A1A1A</color>
+    <color name="tux_divider">#333333</color>
+    <color name="tux_text_primary">#FFFFFF</color>
+    <color name="tux_text_secondary">#B3B3B3</color>
+    <color name="tux_accent">#FFFFFF</color>
+    <color name="tux_on_accent">#000000</color>
+
+    <!-- Сенсорное управление в игре: чёрно-красное -->
+    <color name="tux_touch_fill">#CC000000</color>
+    <color name="tux_touch_fill_pressed">#CCB00000</color>
+    <color name="tux_touch_stroke">#FFE10000</color>
+    <color name="tux_touch_icon">#FFFFFFFF</color>
+    <color name="tux_touch_stick_base">#99000000</color>
+    <color name="tux_touch_stick_knob">#FFE10000</color>
+</resources>
